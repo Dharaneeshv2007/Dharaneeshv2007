@@ -1,295 +1,241 @@
 # 👋 Hey, I'm Dharaneesh V
 
-### 🤖 AI & Machine Learning Enthusiast | 🧠 Deep Learning Explorer | 📊 Data Science & Problem Solving
+\<h3 align="center">🤖 AI & Machine Learning Enthusiast | 🧠 Deep Learning Explorer | 📊 Data Science Enthusiast\</h3>
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+Developer;Deep+Learning+Explorer;Building+Intelligent+AI+Solutions;Turning+Data+Into+Insights](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=750\&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+Developer;Deep+Learning+Explorer;Building+Intelligent+AI+Solutions;Turning+Data+Into+Insights)" alt="Typing SVG" />
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=850&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+Developer;Deep+Learning+Explorer;Generative+AI+Enthusiast;Building+Intelligent+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=25\&duration=3000\&pause=800\&color=00D9FF\&center=true\&vCenter=true\&width=850\&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+Developer;Deep+Learning+Explorer;Generative+AI+Enthusiast;Building+Intelligent+Solutions)" />
 \</p>
 
 \<p align="center">
-&#x20; \<a href="[https://dharaneeshv2007.github.io/Portfolio/](https://dharaneeshv2007.github.io/Portfolio/)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/🌐%20Visit%20My%20Portfolio-36BCF7?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/🌐%20Visit%20My%20Portfolio-36BCF7?style=for-the-badge\&logo=github\&logoColor=white)" alt="Visit My Portfolio"/>
+&#x20; \<a href="[https://dharaneeshv2007.github.io/Portfolio/](https://dharaneeshv2007.github.io/Portfolio/)">
+&#x20;   \<img src="[https://img.shields.io/badge/🌐\_Portfolio-Visit_My_Website-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/🌐_Portfolio-Visit_My_Website-00D9FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Dharaneeshv2007](https://github.com/Dharaneeshv2007)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github)"/>
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Dharaneeshv2007&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge](https://komarev.com/ghpvc/?username=Dharaneeshv2007\&label=PROFILE+VIEWS\&color=00D9FF\&style=for-the-badge)"/>
+\</p>
+
+---
+
+## 🧑‍💻 About Me
+
+\<img align="right" width="200" src="[https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif](https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif)"/>
+
+🎓 **B.Tech Computer Science Student**
+
+🏛️ Kongu Engineering College
+
+📅 2024 – 2028 | CGPA: 8.52
+
+- 🤖 Passionate about Artificial Intelligence.
+- 🧠 Exploring Machine Learning and Deep Learning.
+- 📊 Interested in Data Science and Predictive Analytics.
+- 🔬 Experimenting with Neural Networks and LLMs.
+- ✈️ Developing real-world AI-powered applications.
+- 🧩 Practicing Data Structures and Algorithms.
+- 🚀 Exploring emerging AI technologies.
+
+\<br clear="right"/>
+
+---
+
+## ⚡ Tech Stack & Skills
+
+### 💻 Programming Languages
+
+\<p align="center">
+&#x20; \<a href="[https://www.python.org/](https://www.python.org/)">\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="65"/>\</a>
+&#x20; \<a href="[https://www.java.com/](https://www.java.com/)">\<img src="[https://skillicons.dev/icons?i=java](https://skillicons.dev/icons?i=java)" height="65"/>\</a>
+&#x20; \<a href="[https://en.cppreference.com/w/c/language](https://en.cppreference.com/w/c/language)">\<img src="[https://skillicons.dev/icons?i=c](https://skillicons.dev/icons?i=c)" height="65"/>\</a>
+\</p>
+
+### 🤖 AI / Machine Learning / Deep Learning
+
+\<p align="center">
+&#x20; \<a href="[https://www.tensorflow.org/](https://www.tensorflow.org/)">\<img src="[https://skillicons.dev/icons?i=tensorflow](https://skillicons.dev/icons?i=tensorflow)" height="65"/>\</a>
+&#x20; \<a href="[https://pytorch.org/](https://pytorch.org/)">\<img src="[https://skillicons.dev/icons?i=pytorch](https://skillicons.dev/icons?i=pytorch)" height="65"/>\</a>
+&#x20; \<a href="[https://scikit-learn.org/](https://scikit-learn.org/)">\<img src="[https://skillicons.dev/icons?i=sklearn](https://skillicons.dev/icons?i=sklearn)" height="65"/>\</a>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=probot&logoColor=white](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge\&logo=probot\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Neural_Networks-00A8E8?style=for-the-badge](https://img.shields.io/badge/Neural_Networks-00A8E8?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Explainable_AI-008080?style=for-the-badge](https://img.shields.io/badge/Explainable_AI-008080?style=for-the-badge)"/>
+\</p>
+
+### 📊 Data Science
+
+\<p align="center">
+&#x20; \<a href="[https://numpy.org/](https://numpy.org/)">\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy)"/>\</a>
+&#x20; \<a href="[https://pandas.pydata.org/](https://pandas.pydata.org/)">\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas)"/>\</a>
+&#x20; \<a href="[https://matplotlib.org/](https://matplotlib.org/)">\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)"/>\</a>
+&#x20; \<a href="[https://jupyter.org/](https://jupyter.org/)">\<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)"/>\</a>
+\</p>
+
+### ⚙️ AI Deployment & Backend
+
+\<p align="center">
+&#x20; \<a href="[https://flask.palletsprojects.com/](https://flask.palletsprojects.com/)">\<img src="[https://skillicons.dev/icons?i=flask](https://skillicons.dev/icons?i=flask)" height="60"/>\</a>
+&#x20; \<a href="[https://fastapi.tiangolo.com/](https://fastapi.tiangolo.com/)">\<img src="[https://skillicons.dev/icons?i=fastapi](https://skillicons.dev/icons?i=fastapi)" height="60"/>\</a>
+\</p>
+
+### 🗄️ Database & Tools
+
+\<p align="center">
+&#x20; \<a href="[https://www.mysql.com/](https://www.mysql.com/)">\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" height="60"/>\</a>
+&#x20; \<a href="[https://www.mongodb.com/](https://www.mongodb.com/)">\<img src="[https://skillicons.dev/icons?i=mongodb](https://skillicons.dev/icons?i=mongodb)" height="60"/>\</a>
+&#x20; \<a href="[https://git-scm.com/](https://git-scm.com/)">\<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" height="60"/>\</a>
+&#x20; \<a href="[https://github.com/](https://github.com/)">\<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="60"/>\</a>
+&#x20; \<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)">\<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" height="60"/>\</a>
+\</p>
+
+---
+
+## 🚀 Featured Projects
+
+### ✈️ ADS-B Aircraft Anomaly Detection
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/AI-ANOMALY_DETECTION-00D9FF?style=for-the-badge](https://img.shields.io/badge/AI-ANOMALY_DETECTION-00D9FF?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/ML-Isolation_Forest-purple?style=for-the-badge](https://img.shields.io/badge/ML-Isolation_Forest-purple?style=for-the-badge)"/>
+\</p>
+
+Machine Learning-based aviation monitoring system that identifies abnormal aircraft behavior using real-world ADS-B data.
+
+**Key Features**
+
+- ✈️ Real-world aircraft tracking data.
+- 🧹 Data preprocessing and feature engineering.
+- 🔍 Isolation Forest anomaly detection.
+- 📍 Flight trajectory visualization.
+- 📊 Normal vs anomalous pattern analysis.
+- 🧠 Manual and historical prediction.
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/Dharaneeshv2007/ADS-B](https://github.com/Dharaneeshv2007/ADS-B)">
+&#x20;   \<img src="[https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge\&logo=github)"/>
+&#x20; \</a>
+\</p>
+
+### 🤖 AI-Powered Customer Churn Prediction
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/AI-CUSTOMER_PREDICTION-00C853?style=for-the-badge](https://img.shields.io/badge/AI-CUSTOMER_PREDICTION-00C853?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/DL-LSTM-8A2BE2?style=for-the-badge](https://img.shields.io/badge/DL-LSTM-8A2BE2?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/XAI-SHAP-FF6F00?style=for-the-badge](https://img.shields.io/badge/XAI-SHAP-FF6F00?style=for-the-badge)"/>
+\</p>
+
+Deep learning application that predicts customer churn and provides actionable customer retention insights.
+
+**Key Features**
+
+- 🎯 Customer churn prediction.
+- 🧠 LSTM-based deep learning.
+- 🔎 Explainable AI using SHAP.
+- 💰 Customer Lifetime Value estimation.
+- 💡 Intelligent retention recommendations.
+- 📊 Interactive prediction dashboard.
+- 🚀 Deployed AI application.
+
+\<p align="center">
+&#x20; \<a href="[https://churn-chi.vercel.app/](https://churn-chi.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/🚀\_LIVE_DEMO-00C853?style=for-the-badge](https://img.shields.io/badge/🚀_LIVE_DEMO-00C853?style=for-the-badge)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Dharaneeshv2007/churn](https://github.com/Dharaneeshv2007/churn)">
+&#x20;   \<img src="[https://img.shields.io/badge/💻\_SOURCE_CODE-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/💻_SOURCE_CODE-181717?style=for-the-badge\&logo=github)"/>
+&#x20; \</a>
+\</p>
+
+---
+
+## 🏆 Hackathons
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/🏅\_HackVotrix_Hackathon-2025-blue?style=for-the-badge](https://img.shields.io/badge/🏅_HackVotrix_Hackathon-2025-blue?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/🏅\_CIT_Intelina_Hackathon-2026-purple?style=for-the-badge](https://img.shields.io/badge/🏅_CIT_Intelina_Hackathon-2026-purple?style=for-the-badge)"/>
+\</p>
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Dharaneeshv2007&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Dharaneeshv2007\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)"/>
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Dharaneeshv2007&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Dharaneeshv2007\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+\</p>
+
+### 🔥 Contribution Streak
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=Dharaneeshv2007&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Dharaneeshv2007\&theme=tokyonight\&hide_border=true)"/>
+\</p>
+
+### 📈 Contribution Graph
+
+\<p align="center">
+&#x20; \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Dharaneeshv2007&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Dharaneeshv2007\&theme=tokyo-night\&hide_border=true\&area=true)"/>
+\</p>
+
+---
+
+## 🧩 Problem Solving
+
+### 🟠 LeetCode
+
+\<p align="center">
+&#x20; \<a href="[https://leetcode.com/u/v_dharaneesh/](https://leetcode.com/u/v_dharaneesh/)">
+&#x20;   \<img src="[https://leetcard.jacoblin.cool/v_dharaneesh?theme=dark&font=Karma&ext=heatmap](https://leetcard.jacoblin.cool/v_dharaneesh?theme=dark\&font=Karma\&ext=heatmap)"/>
 &#x20; \</a>
 \</p>
 
 \<p align="center">
 &#x20; \<a href="[https://leetcode.com/u/v_dharaneesh/](https://leetcode.com/u/v_dharaneesh/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-v__dharaneesh-orange?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-v__dharaneesh-orange?style=for-the-badge\&logo=leetcode\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.hackerrank.com/profile/dharaneeshv7305](https://www.hackerrank.com/profile/dharaneeshv7305)">
-&#x20;   \<img src="[https://img.shields.io/badge/HackerRank-dharaneeshv7305-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-dharaneeshv7305-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Dharaneeshv2007](https://github.com/Dharaneeshv2007)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Dharaneeshv2007-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Dharaneeshv2007-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20;   \<img src="[https://img.shields.io/badge/VIEW_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/VIEW_LEETCODE_PROFILE-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
 &#x20; \</a>
 \</p>
-
----
-
-## 🚀 About Me
-
-🎓 **B.Tech Computer Science Student** at **Kongu Engineering College**
-
-📅 **2024 – 2028** | **CGPA: 8.52**
-
-I'm passionate about **Artificial Intelligence, Machine Learning, Deep Learning, and Data Science**.
-
-I enjoy exploring intelligent algorithms, developing predictive models, experimenting with deep learning architectures, and transforming real-world data into meaningful insights.
-
-- 🤖 Artificial Intelligence Enthusiast
-- 🧠 Machine Learning & Deep Learning Explorer
-- 📊 Interested in Data Science and Predictive Analytics
-- 🔬 Exploring Neural Networks and Advanced AI Models
-- ✈️ Building AI-powered real-world applications
-- 🧩 Strengthening Data Structures & Algorithms
-- 💡 Interested in Explainable AI and Model Optimization
-- 🌱 Continuously learning emerging AI technologies
-- 🤝 Open to AI/ML collaborations and innovative projects
-
----
-
-## 🛠️ Technical Skills
-
-### 💻 Programming Languages
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,c](https://skillicons.dev/icons?i=python,java,c)" alt="Programming Languages"/>
-\</p>
-
-### 🤖 Machine Learning & Deep Learning
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch](https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch)" alt="Machine Learning and Deep Learning"/>
-\</p>
-
-- Machine Learning Algorithms
-- Supervised & Unsupervised Learning
-- Anomaly Detection
-- Deep Learning
-- Neural Networks
-- LSTM Networks
-- Model Training & Evaluation
-- Explainable AI (SHAP)
-- Predictive Analytics
-- Feature Engineering
-- Data Preprocessing
-
-### 📊 Data Science & Analysis
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=numpy,pandas](https://skillicons.dev/icons?i=numpy,pandas)" alt="Data Science Tools"/>
-\</p>
-
-- Data Cleaning and Preprocessing
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Statistical Analysis
-- Model Performance Evaluation
-
-### 🌐 AI Deployment & APIs
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,flask,fastapi](https://skillicons.dev/icons?i=python,flask,fastapi)" alt="AI Deployment Technologies"/>
-\</p>
-
-- Flask
-- FastAPI
-- REST API Integration
-- AI Model Deployment
-- Model Inference
-
-### 🗄️ Databases
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" alt="Databases"/>
-\</p>
-
-### 🔧 Tools & Platforms
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea,postman](https://skillicons.dev/icons?i=git,github,vscode,idea,postman)" alt="Development Tools"/>
-\</p>
-
-- Google Colab
-- Jupyter Notebook
-- VS Code
-- Git & GitHub
-- Postman
-
----
-
-# 🚀 Featured AI & ML Projects
-
-## ✈️ ADS-B Aircraft Anomaly Detection
-
-> Machine Learning-based aviation monitoring system designed to identify abnormal aircraft behavior using real-world ADS-B flight data.
-
-**Tech Stack:** `Python` `Machine Learning` `Isolation Forest` `Data Analysis`
-
-### 🔹 Highlights
-
-- ✈️ Processed real-world ADS-B aircraft tracking data.
-- 🧹 Performed data preprocessing and feature engineering.
-- 🔍 Implemented Isolation Forest for anomaly detection.
-- 📊 Analyzed normal and anomalous flight patterns.
-- 📍 Developed flight trajectory visualization.
-- 📈 Evaluated anomaly detection performance.
-- 🧠 Explored historical and manual prediction approaches.
-
-\<p align="left">
-&#x20; \<a href="[https://github.com/Dharaneeshv2007/ADS-B](https://github.com/Dharaneeshv2007/ADS-B)">
-&#x20;   \<img src="[https://img.shields.io/badge/💻%20Repository-ADS--B-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/💻%20Repository-ADS--B-181717?style=for-the-badge\&logo=github)"/>
-&#x20; \</a>
-\</p>
-
----
-
-## 🤖 AI-Powered Customer Churn Prediction
-
-> Deep learning-based predictive system that identifies customers at risk of leaving and provides actionable business insights.
-
-**Tech Stack:** `Python` `Flask` `TensorFlow` `LSTM` `Scikit-learn` `SHAP` `React`
-
-### 🔹 Highlights
-
-- 🎯 Predicts customer churn probability.
-- 🧠 Implements LSTM-based deep learning.
-- 🔎 Explainable AI using SHAP.
-- 💡 Generates customer retention recommendations.
-- 💰 Estimates Customer Lifetime Value (CLV).
-- 🔌 Provides RESTful API integration.
-- 📊 Interactive prediction dashboard.
-- 🚀 Deployed AI-powered application.
-
-\<p align="left">
-&#x20; \<a href="[https://churn-chi.vercel.app/](https://churn-chi.vercel.app/)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/🚀%20Live%20Demo-Customer%20Churn-00C853?style=for-the-badge](https://img.shields.io/badge/🚀%20Live%20Demo-Customer%20Churn-00C853?style=for-the-badge)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Dharaneeshv2007/churn](https://github.com/Dharaneeshv2007/churn)">
-&#x20;   \<img src="[https://img.shields.io/badge/💻%20Repository-Customer%20Churn-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/💻%20Repository-Customer%20Churn-181717?style=for-the-badge\&logo=github)"/>
-&#x20; \</a>
-\</p>
-
----
-
-# 🎯 Areas of Interest
-
-\<p align="center">
-
-🤖 \<b>Artificial Intelligence\</b>
-  •  
-🧠 \<b>Machine Learning\</b>
-  •  
-🔥 \<b>Deep Learning\</b>
-  •  
-📊 \<b>Data Science\</b>
-  •  
-🔬 \<b>Explainable AI\</b>
-  •  
-🧩 \<b>Problem Solving\</b>
-
-\</p>
-
----
-
-# 🏆 Hackathons
-
-🏅 **HackVotrix Hackathon — 2025 | Perundurai**
-
-🏅 **CIT Intelina Hackathon — 2026 | Coimbatore**
-
----
-
-# 📊 GitHub Analytics
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Dharaneeshv2007&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=Dharaneeshv2007\&show_icons=true\&include_all_commits=true\&count_private=false\&hide_border=true\&theme=tokyonight)" height="180"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Dharaneeshv2007&layout=compact&count_private=false&hide_border=true&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=Dharaneeshv2007\&layout=compact\&count_private=false\&hide_border=true\&theme=tokyonight)" height="180"/>
-\</p>
-
-### 📈 Contribution Activity
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Dharaneeshv2007&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Dharaneeshv2007\&theme=tokyo-night\&hide_border=true\&area=true)" width="95%"/> \</p>
-
----
-
-# 🧩 Problem Solving
-
-### 🟠 LeetCode
-
-\<p align="center">   \<a href="[https://leetcode.com/u/v_dharaneesh/](https://leetcode.com/u/v_dharaneesh/)">     \<img src="[https://leetcard.jacoblin.cool/v_dharaneesh?theme=dark&font=Karma&ext=heatmap](https://leetcard.jacoblin.cool/v_dharaneesh?theme=dark\&font=Karma\&ext=heatmap)" width="500"/>   \</a> \</p>
-
-\<p align="center">   \<a href="[https://leetcode.com/u/v_dharaneesh/](https://leetcode.com/u/v_dharaneesh/)">     \<img src="[https://img.shields.io/badge/🧩%20View%20LeetCode%20Profile-v__dharaneesh-orange?style=for-the-badge](https://img.shields.io/badge/🧩%20View%20LeetCode%20Profile-v__dharaneesh-orange?style=for-the-badge)"/>   \</a> \</p>
 
 ### 🟢 HackerRank
 
+\<p align="center">   \<a href="[https://www.hackerrank.com/profile/dharaneeshv7305](https://www.hackerrank.com/profile/dharaneeshv7305)">     \<img src="[https://img.shields.io/badge/VIEW_HACKERRANK_PROFILE-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/VIEW_HACKERRANK_PROFILE-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)"/>   \</a> \</p>
+
+---
+
+## 🎓 Education
+
+| Qualification    | Institution                                     | Details   |
+| ---------------- | ----------------------------------------------- | --------- |
+| B.Tech           | Kongu Engineering College                       | 2024–2028 |
+| Higher Secondary | Blue Bird Matriculation Higher Secondary School | 93%       |
+| SSLC             | Blue Bird Matriculation Higher Secondary School | 90%       |
+
+**Current CGPA:** 8.52
+
+---
+
+## 🔬 Currently Exploring
+
 \<p align="center">
-&#x20; \<a href="[https://www.hackerrank.com/profile/dharaneeshv7305](https://www.hackerrank.com/profile/dharaneeshv7305)">
-&#x20;   \<img src="[https://img.shields.io/badge/🏆%20View%20HackerRank%20Profile-dharaneeshv7305-2EC866?style=for-the-badge](https://img.shields.io/badge/🏆%20View%20HackerRank%20Profile-dharaneeshv7305-2EC866?style=for-the-badge)"/>
-&#x20; \</a>
+&#x20; \<img src="[https://img.shields.io/badge/LLMs-412991?style=for-the-badge](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Computer_Vision-00A8E8?style=for-the-badge](https://img.shields.io/badge/Computer_Vision-00A8E8?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/NLP-FF6F00?style=for-the-badge](https://img.shields.io/badge/NLP-FF6F00?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Model_Optimization-008080?style=for-the-badge](https://img.shields.io/badge/Model_Optimization-008080?style=for-the-badge)"/>
 \</p>
 
 ---
 
-# 📚 Education
+## 🤝 Connect With Me
 
-🎓 **Bachelor of Technology**
+\<p align="center">   \<a href="[https://github.com/Dharaneeshv2007](https://github.com/Dharaneeshv2007)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)"/>   \</a>   \<a href="[https://leetcode.com/u/v_dharaneesh/](https://leetcode.com/u/v_dharaneesh/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>   \</a>   \<a href="[https://www.hackerrank.com/profile/dharaneeshv7305](https://www.hackerrank.com/profile/dharaneeshv7305)">     \<img src="[https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)"/>   \</a> \</p>
 
-**Kongu Engineering College**
-
-`2024 – 2028` | **CGPA: 8.52**
-
-🏫 **Blue Bird Matriculation Higher Secondary School**
-
-`2022 – 2024`
-
-- **10th:** 90%
-- **12th:** 93%
-
----
-
-# 🌱 Currently Exploring
-
-- Advanced Machine Learning Algorithms
-- Deep Learning Architectures
-- Large Language Models (LLMs)
-- Computer Vision
-- Natural Language Processing (NLP)
-- Generative AI
-- AI Model Optimization and Deployment
-
----
+\<p align="center">   \<b>⭐ Thanks for visiting my profile!\</b> \</p>
 
 \<p align="center">
-
-### 🤖 Learn AI → 🧠 Explore ML → 🔬 Experiment → 🚀 Build → 📈 Innovate
-
-\</p>
-
-I'm working toward becoming a skilled **AI & Machine Learning Engineer**, with a strong focus on **Deep Learning, intelligent systems, and real-world AI applications**.
-
----
-
-# 🤝 Connect With Me
-
-\<p align="center">
-
-\<a href="[https://leetcode.com/u/v_dharaneesh/](https://leetcode.com/u/v_dharaneesh/)"> \<img src="[https://img.shields.io/badge/LeetCode-v__dharaneesh-orange?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-v__dharaneesh-orange?style=for-the-badge\&logo=leetcode\&logoColor=white)"/> \</a>
-
-\<a href="[https://www.hackerrank.com/profile/dharaneeshv7305](https://www.hackerrank.com/profile/dharaneeshv7305)"> \<img src="[https://img.shields.io/badge/HackerRank-dharaneeshv7305-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-dharaneeshv7305-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)"/> \</a>
-
-\<a href="[https://github.com/Dharaneeshv2007](https://github.com/Dharaneeshv2007)"> \<img src="[https://img.shields.io/badge/GitHub-Dharaneeshv2007-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Dharaneeshv2007-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
-
-\</p>
-
----
-
-\<p align="center">
-
-⭐ **Thanks for visiting my profile!**
-
-\<br>\<br>
-
-**Learn • Experiment • Innovate • Build 🚀**
-
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:8A2BE2&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,100:8A2BE2\&height=120\&section=footer)"/>
 \</p>
