@@ -15,7 +15,7 @@
 
 🎓 **B.Tech Computer Science Student** at **Kongu Engineering College**
 
-📅 **2024 – 2028** | **CGPA: 8.52**
+📅 **2024 – 2028** | **CGPA: 8.38**
 
 I'm passionate about **Artificial Intelligence, Machine Learning, Deep Learning, and Data Science**.
 
@@ -33,25 +33,56 @@ I enjoy developing intelligent systems, experimenting with advanced machine lear
 
 ---
 
-## ⚡ Technical Skills
 
-### 💻 Programming Languages
 
-[![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
+## 💻 Technical Skills
+
+### 👨‍💻 Programming Languages
 [![Java](https://skillicons.dev/icons?i=java)](https://www.java.com/)
-[![C](https://skillicons.dev/icons?i=c)](https://en.cppreference.com/w/c)
+[![C](https://skillicons.dev/icons?i=c)](https://en.wikipedia.org/wiki/C_(programming_language))
+[![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
 
-### 🤖 AI, Machine Learning & Deep Learning
+### 🌐 Full Stack Development
+[![React](https://skillicons.dev/icons?i=react)](https://react.dev/)
+[![Vite](https://skillicons.dev/icons?i=vite)](https://vite.dev/)
+[![HTML](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS](https://skillicons.dev/icons?i=css)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)](https://restfulapi.net/)
 
-[![TensorFlow](https://skillicons.dev/icons?i=tensorflow)](https://www.tensorflow.org/)
-[![PyTorch](https://skillicons.dev/icons?i=pytorch)](https://pytorch.org/)
+### 🤖 Machine Learning & Deep Learning
 [![Scikit-learn](https://skillicons.dev/icons?i=sklearn)](https://scikit-learn.org/)
+[![TensorFlow](https://skillicons.dev/icons?i=tensorflow)](https://www.tensorflow.org/)
+![Isolation Forest](https://img.shields.io/badge/Isolation_Forest-FF6F00?style=for-the-badge)
+![LSTM](https://img.shields.io/badge/LSTM-8A2BE2?style=for-the-badge)
+![CNN](https://img.shields.io/badge/CNN-00A8E8?style=for-the-badge)
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge)
-![Neural Networks](https://img.shields.io/badge/Neural_Networks-00A8E8?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
-![Explainable AI](https://img.shields.io/badge/Explainable_AI-008080?style=for-the-badge)
+### 🧠 NLP & Generative AI
+![NLP](https://img.shields.io/badge/NLP-412991?style=for-the-badge)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![RAG](https://img.shields.io/badge/RAG-008080?style=for-the-badge)
+![TR-OCR](https://img.shields.io/badge/TR--OCR-007ACC?style=for-the-badge)
+
+### 📊 Data Science & Explainable AI
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![SHAP](https://img.shields.io/badge/SHAP-FF4B4B?style=for-the-badge)
+
+### 🗄️ Database & Data Analytics
+[![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
+[![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org/)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+### 🛠️ Tools & Platforms
+[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/)
+[![VS Code](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com/)
+[![Postman](https://skillicons.dev/icons?i=postman)](https://www.postman.com/)
+[![Vercel](https://skillicons.dev/icons?i=vercel)](https://vercel.com/)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
 **Concepts & Techniques**
 
